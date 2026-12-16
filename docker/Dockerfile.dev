@@ -3,7 +3,7 @@
 # (coverage), the macOS target (type-checks the macOS code paths; nothing is run there), procps (the tests
 # look at /proc), and curl (the demo).
 # Build: docker build -f docker/Dockerfile.dev -t gate-dev docker/
-FROM rust@sha256:d7482085ff5b415f84dba5647ae71606650bdef00db7aeb69f4b3d170c3e4082
+FROM rust@sha256:df62ac7989cb1de3fe91497ed50fdb5148534baafcb75bdabef0a5f7b965f7a2
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates curl procps \
  && rm -rf /var/lib/apt/lists/* \
  && rustup component add clippy rustfmt llvm-tools-preview --toolchain 1.95.0 \
